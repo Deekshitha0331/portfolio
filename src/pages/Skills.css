@@ -1,0 +1,170 @@
+.skills {
+  padding: 0; 
+}
+
+.skills__inner {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.skills__title {
+  text-align: center;
+  font-size: 56px;
+  font-weight: 800; 
+  letter-spacing: 0.2px;
+  margin: 0 0 36px;
+  color: #f4c84a;
+}
+
+.skills__title--spaced {
+  margin-top: 52px;
+}
+
+
+.skills__grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 34px;
+  align-items: center;
+  justify-items: center;
+}
+
+.skillCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.skillIcon {
+  width: 100px;   
+  height: 100px;  
+  border-radius: 999px;
+  display: grid;
+  place-items: center;
+
+  font-size: 50px; 
+  color: #fff;
+
+  box-shadow: 0 16px 44px rgba(0, 0, 0, 0.55);
+  transform: translateZ(0);
+  transition: transform 0.18s ease, filter 0.18s ease;
+  user-select: none;
+}
+
+.skillIcon:hover {
+  transform: translateY(-4px);
+  filter: brightness(1.06);
+}
+
+.skillLabel {
+  color: rgba(231, 238, 252, 0.85);
+  font-weight: 650; /* less bold */
+  font-size: 15px;
+}
+
+/* Circle gradients */
+.skill--html {
+  background: radial-gradient(circle at 30% 30%, #ffb34d, #f97316);
+}
+.skill--css {
+  background: radial-gradient(circle at 30% 30%, #60a5fa, #2563eb);
+}
+.skill--java {
+  background: radial-gradient(circle at 30% 30%, #a78bfa, #7c3aed);
+}
+.skill--python {
+  background: radial-gradient(circle at 30% 30%, #93c5fd, #3b82f6);
+}
+.skill--react {
+  background: radial-gradient(circle at 30% 30%, #67e8f9, #0ea5e9);
+}
+.skill--c {
+  background: radial-gradient(circle at 30% 30%, #9ca3af, #4b5563);
+}
+.skill--cpp {
+  background: radial-gradient(circle at 30% 30%, #818cf8, #4f46e5);
+}
+.skill--sql {
+  background: radial-gradient(circle at 30% 30%, #fca5a5, #ef4444);
+}
+
+/* INTERNSHIPS (Patents-style cards) */
+.internships {
+  display: grid;
+  gap: 18px;
+}
+
+.internCard {
+  padding: 22px 24px;
+  border-radius: 14px; 
+  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  box-shadow: 0 14px 44px rgba(0, 0, 0, 0.38);
+  backdrop-filter: blur(10px);
+}
+
+.internCard__top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 18px;
+  margin-bottom: 10px;
+}
+
+.internCard__role {
+  font-size: 18px;
+  font-weight: 750; 
+  letter-spacing: 0.2px;
+  color: #f4c84a; 
+  text-transform: uppercase;
+}
+
+.internCard__company {
+  margin-top: 6px;
+  font-size: 16px;
+  font-weight: 650;
+  color: rgba(231, 238, 252, 0.92);
+}
+
+.internCard__dates {
+  font-size: 14px;
+  font-weight: 650;
+  color: rgba(231, 238, 252, 0.65);
+  white-space: nowrap;
+}
+
+.internCard__desc {
+  font-size: 15px;
+  line-height: 1.65;
+  color: rgba(231, 238, 252, 0.78);
+}
+
+/* Responsive */
+@media (max-width: 980px) {
+  .skills__title {
+    font-size: 46px;
+  }
+
+  .skills__grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+  }
+}
+
+@media (max-width: 720px) {
+  .skills__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+  }
+
+  .skillIcon {
+    width: 104px;
+    height: 104px;
+    font-size: 46px;
+  }
+
+  .internCard {
+    padding: 18px 18px;
+  }
+}

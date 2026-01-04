@@ -1,0 +1,77 @@
+:root {
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  color-scheme: dark;
+  font-weight: 400;
+
+  /* shared sizing */
+  --container: 1100px;
+  --sectionY: 72px;      /* consistent section spacing */
+  --sectionY-sm: 58px;
+  --navOffset: 92px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: radial-gradient(1200px 700px at 20% 10%, rgba(60, 90, 160, 0.35), transparent 60%),
+    radial-gradient(900px 600px at 80% 30%, rgba(20, 60, 120, 0.25), transparent 55%),
+    #060b14;
+
+  color: #e7eefc;
+
+  /* ✅ makes font look less “fat” on Mac */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  color: inherit;
+}
+
+/* ✅ Remove default browser margins that create random spacing */
+h1, h2, h3, h4, p {
+  margin: 0;
+}
+
+/* ✅ Consistent typography (prevents “fat” look) */
+h1 {
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+h2 {
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+h3 {
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+p {
+  line-height: 1.7;
+}
+
+/* ✅ ONE source of truth for section spacing */
+main section {
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: var(--sectionY) 20px;
+  scroll-margin-top: var(--navOffset);
+}
+
+/* ✅ tighter spacing on small screens */
+@media (max-width: 720px) {
+  main section {
+    padding: var(--sectionY-sm) 18px;
+  }
+}
